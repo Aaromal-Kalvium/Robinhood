@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Robin Hood</title>
     <!-- <link rel="stylesheet" href="robin.css" /> -->
-     <style>
-      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500; 600;700;800&display=swap');
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500; 600;700;800&display=swap');
 @import url('https://db.onlinewebfonts.com/c/0bb7d8838e26b1174a331afdbe0022e3?family=Test+Martina+Plantijn');
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
 
@@ -45,6 +45,7 @@ body::-webkit-scrollbar {
 }
 #mid-nav{
    margin-top: 0.7rem;
+   
 }
 .logo{
     height: 60px;
@@ -83,13 +84,18 @@ body::-webkit-scrollbar {
 .lang{
     background-color: transparent;
     color: white;
-    padding: 10px 25px;
+    padding: 10px 25px; 
     font-weight: 500;
     text-decoration: none;
     transition: 0.3s;
     font-size: 20px;
     border: none;
+    /* background-color: rgba(0, 0, 0, 0.5); */
 }
+/* .lang option {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: black;
+} */
 .lang:hover{
     transform: scale(1.1);
     color: #8fef00;
@@ -114,8 +120,7 @@ body::-webkit-scrollbar {
     font-weight: 500;
     text-decoration: none;
     transition: 0.3s;
-    font-size: 20px;
-    
+    font-size: 20px;    
 }
 .signup:hover{
     transform: scale(1.1);
@@ -457,14 +462,14 @@ header{
     font-weight: 400;
     font-family: Capsule Sans Text, sans-serif;
 }
- .lastblock {
+ /* .lastblock {
   position: relative;
   width: 100%;
   height: 100vh;
   background-color: #8fef00;
   background-size: cover;
-  overflow: hidden;
-}
+  overflow: hidden;} */
+
 #card6, .lastblock img {
   width: 500px;
   position: absolute;
@@ -472,8 +477,194 @@ header{
   bottom: 0;
   transform: translateX(-50%);
 }
+.footer-banner img {
+  width: 100%;
+  height: 100px;
+  display: block;
+  margin-top: 30px;
+}
+.main-footer {
+  background-color:  #8fef00;
+  color: #000000;
+  padding: 60px 10%;
+  margin-top: 100px;
+  border-top: 1px solid #000000;
+}
 
-     </style>
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-col h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #8fef00;
+  font-weight: 600;
+}
+
+.footer-col a {
+  color: #000000;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.footer-col a:hover {
+  color: #8fef00;
+  transform: translateX(5px);
+}
+
+.footer-logo {
+  width: 140px;
+  margin-bottom: 15px;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 40px;
+  border-top: 1px solid #000000;
+  margin-top: 50px;
+  font-size: 14px;
+  color: #000000;
+}
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 10px 15px;
+    justify-content: space-between;
+  }
+
+  #mid-nav {
+    display: none;
+  }
+
+  .nav-buttons {
+    position: static;
+    display: flex;
+    gap: 10px;
+  }
+
+  .login, .signup {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+  .goldpara,
+  .greenpara,
+  .para,
+  .blackpara,
+  .hipara {
+    font-size: 2rem;
+    line-height: 1.2;
+    padding-right: 0 !important;
+  }
+
+  .desc,
+  .whitedesc,
+  .whitedesc1,
+  .blackp {
+    font-size: 15px;
+  }
+
+  
+  .hero-content,
+  .hero-content1 {
+    padding: 0 20px;
+    text-align: left;
+  }
+
+
+  .gold-text {
+    left: 5%;
+    width: 90%;
+    text-align: center;
+  }
+
+
+  .strategieslogo {
+    padding-right: 0;
+    width: 160px;
+  }
+
+
+  .card_5 {
+    height: auto;
+    padding: 50px 20px;
+  }
+
+  .icons-container,
+  .icons-container2 {
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 40px;
+  }
+
+  .card_6 {
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .card_6-content {
+    position: static;
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .card_6-content h1 {
+    font-size: 2rem;
+  }
+
+  .card_6-content p,
+  .card_6-content a {
+    left: auto;
+  }
+
+  #card6 {
+    position: static;
+    width: 85%;
+    max-width: 350px;
+    margin: 20px auto 0 auto;
+    transform: none;
+  }
+
+
+  .card_7 {
+    height: auto;
+    position: relative;
+  }
+
+  #video2 {
+    height: 250px;
+    object-fit: cover;
+  }
+
+  .card_7-content {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+  }
+
+  .card_7-content h1 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+  }
+    .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-col {
+    margin-bottom: 25px;
+  }
+}
+
+</style>
   </head>
   <body>
     <header class="main-header">
@@ -496,7 +687,7 @@ header{
             <option>Futures</option>
             <option>Trading</option>
             <option>Banking</option>
-            </option>Credit Card</option>
+            <option>Credit Card</option>
             <option>Social</option>
             <option>Ventures</option>
           </select>
@@ -610,9 +801,38 @@ type="video/webm">
             <h1>Join a new generation<br> of investors</h1>
             <button class="learn-btn">Get started</button>
 
-        </div><section >
-<div class="lastblock">
         </div>
-        </section>
+        <footer class="main-footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <img src="https://i.ibb.co/mCt1SQCQ/Airbrush-Image-Enhancer-1761054295772-removebg-preview.png" class="footer-logo" alt="Logo">
+      <p>Empowering investors worldwide.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <a href="#">Strategies</a>
+      <a href="#">Gold Plans</a>
+      <a href="#">Pro Tools</a>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <a href="#">Help Center</a>
+      <a href="#">FAQ</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Your Company Name. All Rights Reserved.</p>
+   <img src="https://i.ibb.co/7Jx4c4GH/Logo.png" alt="Robinhood footer">
+  </div>
+</footer>
+
   </body>
 </html>
